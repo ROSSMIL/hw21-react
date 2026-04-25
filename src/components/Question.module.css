@@ -1,0 +1,17 @@
+.container {
+  margin-bottom: 30px;
+  font-family: sans-serif;
+}
+
+.questionTitle {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.option {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
